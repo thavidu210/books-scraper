@@ -13,5 +13,6 @@ A simple web scraper for books.toscrape.com to extract books details and save th
 1. Clone the repository:
    ```bash
    git clone https://github.com/thavidu210/books-scraper.git
-   pip install -r requirements.txt
    cd books-scraper
+   pip install -r requirements.txt
+  
