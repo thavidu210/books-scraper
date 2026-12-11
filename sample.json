@@ -1,0 +1,66 @@
+[
+    {
+        "product_title": "A Light in the Attic",
+        "product_link": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+        "product_image": "https://books.toscrape.com/media/cache/2c/da/2cdad67c44b002e7ead0cc35693c0e8b.jpg",
+        "product_rating": "Three",
+        "price": "51.77",
+        "stock": "In stock"
+    },
+    {
+        "product_title": "Tipping the Velvet",
+        "product_link": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+        "product_image": "https://books.toscrape.com/media/cache/26/0c/260c6ae16bce31c8f8c95daddd9f4a1c.jpg",
+        "product_rating": "One",
+        "price": "53.74",
+        "stock": "In stock"
+    },
+    {
+        "product_title": "Soumission",
+        "product_link": "https://books.toscrape.com/catalogue/soumission_998/index.html",
+        "product_image": "https://books.toscrape.com/media/cache/3e/ef/3eef99c9d9adef34639f510662022830.jpg",
+        "product_rating": "One",
+        "price": "50.10",
+        "stock": "In stock"
+    },
+    {
+        "product_title": "Sharp Objects",
+        "product_link": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html",
+        "product_image": "https://books.toscrape.com/media/cache/32/51/3251cf3a3412f53f339e42cac2134093.jpg",
+        "product_rating": "Four",
+        "price": "47.82",
+        "stock": "In stock"
+    },
+    {
+        "product_title": "Sapiens: A Brief History of Humankind",
+        "product_link": "https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html",
+        "product_image": "https://books.toscrape.com/media/cache/be/a5/bea5697f2534a2f86a3ef27b5a8c12a6.jpg",
+        "product_rating": "Five",
+        "price": "54.23",
+        "stock": "In stock"
+    },
+    {
+        "product_title": "The Requiem Red",
+        "product_link": "https://books.toscrape.com/catalogue/the-requiem-red_995/index.html",
+        "product_image": "https://books.toscrape.com/media/cache/68/33/68339b4c9bc034267e1da611ab3b34f8.jpg",
+        "product_rating": "One",
+        "price": "22.65",
+        "stock": "In stock"
+    },
+    {
+        "product_title": "The Dirty Little Secrets of Getting Your Dream Job",
+        "product_link": "https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html",
+        "product_image": "https://books.toscrape.com/media/cache/92/27/92274a95b7c251fea59a2b8a78275ab4.jpg",
+        "product_rating": "Four",
+        "price": "33.34",
+        "stock": "In stock"
+    },
+    {
+        "product_title": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+        "product_link": "https://books.toscrape.com/catalogue/the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993/index.html",
+        "product_image": "https://books.toscrape.com/media/cache/3d/54/3d54940e57e662c4dd1f3ff00c78cc64.jpg",
+        "product_rating": "Three",
+        "price": "17.93",
+        "stock": "In stock"
+    }
+]
