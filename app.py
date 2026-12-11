@@ -13,7 +13,7 @@ logging.basicConfig(
 
 try:
 
-  url ="https://books.toscrape.com/"
+  url ="https://books.toscrape.com/" #add url
 
   response = requests.get(url)
   response.raise_for_status()
